@@ -1,8 +1,8 @@
-# JIZURA 自訂版
+# JIZURA 合併版預覽
 
 以歌詞與音樂製作動態歌詞影片的瀏覽器編輯器。此版本基於 [JIZURA v0.14.2 主分支](https://github.com/852wa/JIZURA/commit/4e308abecd8d0fa0b85d0664218aea473aaed690)，加入時間軸與 R3.51 擴充功能。
 
-**[開啟繁體中文編輯器](https://fdk3r6b.github.io/JIZURA-custom/zh-hant/)** · [其他語系](https://fdk3r6b.github.io/JIZURA-custom/) · [擴充功能說明](extensions/README.md)
+**[開啟繁體中文編輯器](https://fdk3r6b.github.io/JIZURA-preview/zh-hant/)** · [其他語系](https://fdk3r6b.github.io/JIZURA-preview/) · [擴充功能說明](extensions/README.md)
 
 ## 主要改進
 
@@ -24,7 +24,7 @@
 
 ## 快速開始
 
-1. 開啟 [繁體中文編輯器](https://fdk3r6b.github.io/JIZURA-custom/zh-hant/)，載入音訊並輸入歌詞。
+1. 開啟 [繁體中文編輯器](https://fdk3r6b.github.io/JIZURA-preview/zh-hant/)，載入音訊並輸入歌詞。
 2. 調整時間軸上的片段，選取手法、動畫速率與畫面效果。
 3. 在「畫面編輯室」調整節奏敏感度與鏡頭樣式。
 4. 預覽後選擇輸出格式與範圍，開始匯出。

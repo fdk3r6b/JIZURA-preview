@@ -5,7 +5,7 @@ import shutil
 
 root = Path(__file__).resolve().parents[1]
 site = root / "_site"
-base = os.environ.get("PAGES_BASE_URL", "https://fdk3r6b.github.io/JIZURA-custom/").rstrip("/") + "/"
+base = os.environ.get("PAGES_BASE_URL", "https://fdk3r6b.github.io/JIZURA-preview/").rstrip("/") + "/"
 site.mkdir(exist_ok=True)
 for folder in ("", "en", "zh-hant", "zh-hans", "ko", "id", "vi"):
     source = root / folder / "index.html"

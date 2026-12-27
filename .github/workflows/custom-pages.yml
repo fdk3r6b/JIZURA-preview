@@ -2,7 +2,7 @@ name: Deploy custom editor
 
 on:
   push:
-    branches: [main]
+    branches: [preview]
   workflow_dispatch:
 
 permissions:
@@ -29,7 +29,7 @@ jobs:
       - run: python build_custom.py
       - run: python tools/prepare_custom_pages.py
         env:
-          PAGES_BASE_URL: https://fdk3r6b.github.io/JIZURA-custom/
+          PAGES_BASE_URL: https://fdk3r6b.github.io/JIZURA-preview/
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
